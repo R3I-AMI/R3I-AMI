@@ -41,7 +41,7 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a></h3>
-      <p>A fork of [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), itself descended from the Eevee Spotify project lineage.</p>
+      <p>A fork of [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), descended from the Eevee Spotify project lineage.</p>
       <p><code>Objective-C</code> <code>iOS</code> <code>Customization</code></p>
     </td>
     <td width="50%">
@@ -56,8 +56,8 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
 
 - [Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie); upstream credit also belongs to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
 - [Vitrine](https://github.com/R3I-AMI/vitrine) — forked from [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine), originally derived from [spoti.pw](https://github.com/skopevoj/spoti.pw) by Vojtěch Škopek.
-- [Eevee Spotify Reincarnated](https://github.com/R3I-AMI/eeveespotifyreincarnated) — forked from [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), with credit to its maintainers and the broader Eevee/Spotilife lineage.
-- [warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked project; the upstream source information should be confirmed in the repository before redistributing it.
+- [Eevee Spotify Reincarnated](https://github.com/R3I-AMI/eeveespotifyreincarnated) — forked from [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), with credit to its maintainers and the Eevee/Spotilife lineage.
+- [warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked PHP project; upstream source details should be confirmed before redistribution.
 
 ## Tech and tools
 
