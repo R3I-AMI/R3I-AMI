@@ -23,6 +23,10 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
 - 🧩 Interested in jailbreak tooling, app customization, and offline media workflows
 - 🌐 Bilingual interface ideas: English and Russian
 
+<div align="center">
+<img src="https://github.com/user-attachments/assets/88ff041a-02c3-4005-9c49-e33bb6a8a6cf" alt="Anime girl animation" width="220">
+</div>
+
 ## Featured projects
 
 <table>
