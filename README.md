@@ -1,6 +1,6 @@
-![Paw animation](https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e)
-
 <div align="center">
+
+<img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="220">
 
 # R3I-AMI
 
