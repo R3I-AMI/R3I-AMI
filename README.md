@@ -1,6 +1,12 @@
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
-<img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="180">
+<table role="presentation" align="center" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><img src="assets/paw.gif" alt="Paw animation" width="180"></td>
+    <td width="40"></td>
+    <td><img src="assets/paw.gif" alt="Paw animation" width="180"></td>
+  </tr>
+</table>
 
 # 𝕽3𝕴-𝕬𝕸𝕴
 
