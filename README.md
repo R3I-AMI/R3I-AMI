@@ -7,7 +7,7 @@
 [![GitHub followers](https://img.shields.io/github/followers/R3I-AMI?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=58a6ff)](https://github.com/R3I-AMI)
 [![Profile views](https://komarev.com/ghpvc/?username=R3I-AMI&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/R3I-AMI)
 
-I build polished iOS experiences and experiment with the software behind the apps I use every day.
+iOS tinkerer and music app enthusiast. Building custom Spotify experiences for iOS.
 
 </div>
 
