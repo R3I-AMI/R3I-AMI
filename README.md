@@ -87,10 +87,6 @@ Building custom Spotify experiences and tools for iOS.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </div>
 
-<h2 align="center">GitHub activity</h2>
-
-<p align="center"><a href="https://github.com/R3I-AMI">View my native GitHub contribution graph on my profile</a></p>
-
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=R3I-AMI&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub statistics">
