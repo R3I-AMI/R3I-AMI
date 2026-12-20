@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
 <img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="180">
 
@@ -18,14 +18,18 @@ Building custom Spotify experiences and tools for iOS.
 > [!IMPORTANT]
 > **Repository attribution:** The projects below are forks or derivatives, not my original creations. I preserve, customize, and experiment with them while crediting their upstream maintainers and communities.
 
-## About
+<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">About</h2>
 
-- 🍎 Building iOS projects with **Objective-C**
-- 🎧 Exploring Spotify client customizations, native downloads, and Liquid Glass-style interfaces
-- 🧩 Interested in jailbreak tooling, app customization, and offline media workflows
-- 🌐 Exploring bilingual interfaces in English and Russian
+<div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
+<ul>
+  <li>🍎 Building iOS projects with <strong>Objective-C</strong></li>
+  <li>🎧 Exploring Spotify client customizations, native downloads, and Liquid Glass-style interfaces</li>
+  <li>🧩 Interested in jailbreak tooling, app customization, and offline media workflows</li>
+  <li>🌐 Exploring bilingual interfaces in English and Russian</li>
+</ul>
+</div>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 <img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
 </div>
 
@@ -58,20 +62,21 @@ Building custom Spotify experiences and tools for iOS.
   </tr>
 </table>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 <img src="assets/paw.gif" alt="Paw animation" width="140">
 </div>
 
-## Forks and credits
+<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Forks and credits</h2>
 
-- [Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie), with upstream credit to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
+<div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;"><ul>
+<li>[Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie), with upstream credit to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
 - [Vitrine](https://github.com/R3I-AMI/vitrine) — forked from [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine), originally derived from [spoti.pw](https://github.com/skopevoj/spoti.pw) by Vojtěch Škopek.
 - [Eevee Spotify Reincarnated](https://github.com/R3I-AMI/eeveespotifyreincarnated) — forked from [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), with credit to its maintainers and the Eevee/Spotilife lineage.
-- [warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked PHP project; confirm upstream source details before redistribution.
+<li>[warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked PHP project; confirm upstream source details before redistribution.
 
-## Tech and tools
+<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Tech and tools</h2>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
   <img src="https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C">
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
@@ -79,20 +84,20 @@ Building custom Spotify experiences and tools for iOS.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </div>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 <img src="assets/activity.gif" alt="Animated GitHub activity decoration" width="220">
 </div>
 
-## GitHub activity
+<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">GitHub activity</h2>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=R3I-AMI&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R3I-AMI&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top languages">
 
 </div>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
 [![Streak](https://streak-stats.demolab.com?user=R3I-AMI&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)](https://git.io/streak-stats)
 
@@ -100,11 +105,11 @@ Building custom Spotify experiences and tools for iOS.
 
 ---
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 <img src="https://github.com/user-attachments/assets/68486d3b-69cb-4054-95bb-4b544fea647d" alt="Sleeping cat animation" width="220">
 </div>
 
-<div align="center">
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
 **Always exploring new ways to make software feel better.**
 
