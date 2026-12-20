@@ -1,4 +1,4 @@
-https://github.com/user-attachments/assets/3c1f22c8-e56f-432f-9fb4-649ca75b275e
+![Paw animation](https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e)
 
 <div align="center">
 
