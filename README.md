@@ -95,14 +95,18 @@ Building custom Spotify experiences and tools for iOS.
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=R3I-AMI&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R3I-AMI&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top languages">
+[![R3I-AMI's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=R3I-AMI&custom_title=Contribution%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true)](https://github.com/R3I-AMI)
+
+<img src="https://ghchart.rshah.org/58a6ff/R3I-AMI" alt="R3I-AMI's GitHub contribution calendar" width="720">
 
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
-[![Streak](https://streak-stats.demolab.com?user=R3I-AMI&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)](https://git.io/streak-stats)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=R3I-AMI&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R3I-AMI&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top languages">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=R3I-AMI&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e)](https://git.io/streak-stats)
 
 </div>
 
