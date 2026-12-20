@@ -95,7 +95,7 @@ Building custom Spotify experiences and tools for iOS.
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
-[![R3I-AMI's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=R3I-AMI&custom_title=Contribution%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true)](https://github.com/R3I-AMI)
+[![R3I-AMI Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=R3I-AMI&custom_title=R3I-AMI%20Contribution%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true)](https://github.com/R3I-AMI)
 
 <img src="https://ghchart.rshah.org/58a6ff/R3I-AMI" alt="R3I-AMI's GitHub contribution calendar" width="720">
 
