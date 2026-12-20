@@ -13,6 +13,9 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
 
 </div>
 
+> [!IMPORTANT]
+> **Repository attribution:** I am not the original creator of the projects featured below. These repositories are forks or derivative work from upstream maintainers. I preserve, customize, or experiment with them and give credit to the original authors and communities.
+
 ## About
 
 - 🍎 Working across iOS projects in **Objective-C**
@@ -26,28 +29,35 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a></h3>
-      <p>Native offline downloads and an EN/RU interface for Vitrine, paired with Liquid Glass album controls.</p>
+      <p>An unofficial derivative of [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie), adding native offline downloads and an EN/RU interface to Vitrine.</p>
       <p><code>Objective-C</code> <code>iOS</code> <code>Music</code></p>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a></h3>
-      <p>A Liquid Glass and Apple Music-inspired take on Spotify for iOS.</p>
+      <p>A fork of [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine), which is based on [skopevoj/spoti.pw](https://github.com/skopevoj/spoti.pw).</p>
       <p><code>Objective-C</code> <code>UI/UX</code> <code>GPL-3.0</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a></h3>
-      <p>Experiments focused on enhancing the Spotify experience on iOS.</p>
+      <p>A fork of [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), itself descended from the Eevee Spotify project lineage.</p>
       <p><code>Objective-C</code> <code>iOS</code> <code>Customization</code></p>
     </td>
     <td width="50%">
       <h3><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a></h3>
-      <p>A PHP project for exploring bot automation and deployment workflows.</p>
+      <p>A forked PHP project retained for automation experiments. Original upstream attribution is preserved by the source repository.</p>
       <p><code>PHP</code> <code>Automation</code></p>
     </td>
   </tr>
 </table>
+
+## Forks and credits
+
+- [Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie); upstream credit also belongs to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
+- [Vitrine](https://github.com/R3I-AMI/vitrine) — forked from [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine), originally derived from [spoti.pw](https://github.com/skopevoj/spoti.pw) by Vojtěch Škopek.
+- [Eevee Spotify Reincarnated](https://github.com/R3I-AMI/eeveespotifyreincarnated) — forked from [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), with credit to its maintainers and the broader Eevee/Spotilife lineage.
+- [warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked project; the upstream source information should be confirmed in the repository before redistributing it.
 
 ## Tech and tools
 
