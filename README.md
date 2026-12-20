@@ -2,6 +2,14 @@
 
 <img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="180">
 
+<table role="presentation" align="center" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112"></td>
+    <td width="300"></td>
+    <td><img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112"></td>
+  </tr>
+</table>
+
 # 𝕽3𝕴-𝕬𝕸𝕴
 
 **iOS tinkerer · Music app enthusiast · Open-source builder**
