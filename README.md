@@ -77,6 +77,10 @@ Building custom Spotify experiences and tools for iOS.
 </ul>
 </div>
 
+<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
+<img src="assets/activity.gif" alt="Circular animation" width="220">
+</div>
+
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Tech and tools</h2>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
