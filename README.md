@@ -56,6 +56,10 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
   </tr>
 </table>
 
+<div align="center">
+<img src="assets/paw.gif" alt="Paw animation" width="140">
+</div>
+
 ## Forks and credits
 
 - [Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie); upstream credit also belongs to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
