@@ -24,7 +24,7 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
 - 🌐 Bilingual interface ideas: English and Russian
 
 <div align="center">
-<img src="assets/featured-projects.gif" alt="Anime girl animation" width="220">
+<img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
 </div>
 
 ## Featured projects
