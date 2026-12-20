@@ -21,6 +21,10 @@ Building custom Spotify experiences and tools for iOS.
 
 ---
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1705a21f-b53b-41d3-9f62-197f478ba60c" alt="Important section animation" width="180">
+</div>
+
 > [!IMPORTANT]
 > **Repository attribution:** The projects below are forks or derivatives, not my original creations. I preserve, customize, and experiment with them while crediting their upstream maintainers and communities.
 
