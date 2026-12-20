@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="180">
 
-# R3I-AMI
+# 𝕽3𝕴-𝕬𝕸𝕴
 
 **iOS tinkerer · Music app enthusiast · Open-source builder**
 
