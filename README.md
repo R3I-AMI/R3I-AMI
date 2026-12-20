@@ -87,19 +87,11 @@ Building custom Spotify experiences and tools for iOS.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </div>
 
-<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-<img src="assets/activity.gif" alt="Animated GitHub activity decoration" width="220">
-</div>
+<h2 align="center">GitHub activity</h2>
 
-<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">GitHub activity</h2>
-
-<div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-
-[![R3I-AMI Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=R3I-AMI&custom_title=R3I-AMI%20Contribution%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true)](https://github.com/R3I-AMI)
-
-<img src="https://ghchart.rshah.org/58a6ff/R3I-AMI" alt="R3I-AMI's GitHub contribution calendar" width="720">
-
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=R3I-AMI&custom_title=GitHub%20Activity&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph for R3I-AMI" width="100%">
+</p>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 
