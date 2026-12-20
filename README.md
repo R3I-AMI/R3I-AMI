@@ -33,7 +33,7 @@ Building custom Spotify experiences and tools for iOS.
 <img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
 </div>
 
-## Featured projects
+<h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Featured projects</h2>
 
 <table>
   <tr>
@@ -68,11 +68,14 @@ Building custom Spotify experiences and tools for iOS.
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Forks and credits</h2>
 
-<div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;"><ul>
-<li>[Vitrine-Pixie](https://github.com/R3I-AMI/Vitrine-Pixie) — forked from [Glongq/Vitrine-Pixie](https://github.com/Glongq/Vitrine-Pixie), with upstream credit to [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine) and [spoti.pw](https://github.com/skopevoj/spoti.pw).
-- [Vitrine](https://github.com/R3I-AMI/vitrine) — forked from [My-Name-Is-Jeff/vitrine](https://github.com/My-Name-Is-Jeff/vitrine), originally derived from [spoti.pw](https://github.com/skopevoj/spoti.pw) by Vojtěch Škopek.
-- [Eevee Spotify Reincarnated](https://github.com/R3I-AMI/eeveespotifyreincarnated) — forked from [SideloadLabs/EeveeSpotifyReincarnated](https://github.com/SideloadLabs/EeveeSpotifyReincarnated), with credit to its maintainers and the Eevee/Spotilife lineage.
-<li>[warp-bot](https://github.com/R3I-AMI/warp-bot) — a forked PHP project; confirm upstream source details before redistribution.
+<div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
+<ul>
+  <li><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a> — forked from <a href="https://github.com/Glongq/Vitrine-Pixie">Glongq/Vitrine-Pixie</a>, with upstream credit to <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a> and <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a>.</li>
+  <li><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a> — forked from <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a>, originally derived from <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a> by Vojtěch Škopek.</li>
+  <li><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a> — forked from <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs/EeveeSpotifyReincarnated</a>, with credit to its maintainers and the Eevee/Spotilife lineage.</li>
+  <li><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a> — a forked PHP project; confirm upstream source details before redistribution.</li>
+</ul>
+</div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Tech and tools</h2>
 
