@@ -1,6 +1,6 @@
-<div align="center">
+![Paw animation](https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e)
 
-<img src="https://github.com/user-attachments/assets/8abbabad-010d-4425-b50e-6a3e3af25c3e" alt="Paw animation" width="220">
+<div align="center">
 
 # R3I-AMI
 
@@ -85,6 +85,10 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
 </div>
 
 ---
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/68486d3b-69cb-4054-95bb-4b544fea647d" alt="Sleeping cat animation" width="220">
+</div>
 
 <div align="center">
 
