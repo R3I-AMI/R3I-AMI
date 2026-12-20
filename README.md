@@ -77,6 +77,10 @@ iOS tinkerer and music app enthusiast. Building custom Spotify experiences for i
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </p>
 
+<div align="center">
+<img src="assets/activity.gif" alt="Animated GitHub activity decoration" width="220">
+</div>
+
 ## GitHub activity
 
 <div align="center">
