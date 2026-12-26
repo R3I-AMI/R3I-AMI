@@ -34,6 +34,7 @@ Building custom Spotify experiences and tools for iOS.
 <ul>
   <li>🍎 Building iOS projects with <strong>Objective-C</strong></li>
   <li>🎧 Exploring Spotify client customizations, native downloads, and Liquid Glass-style interfaces</li>
+  <li>🎨 Creating themes and visual experiments for Spotify's terminal and iOS experiences</li>
   <li>🧩 Interested in jailbreak tooling, app customization, and offline media workflows</li>
   <li>🌐 Exploring bilingual interfaces in English and Russian</li>
 </ul>
@@ -60,6 +61,18 @@ Building custom Spotify experiences and tools for iOS.
   </tr>
   <tr>
     <td valign="top" width="50%">
+      <h3><a href="https://github.com/R3I-AMI/Clover">Clover</a></h3>
+      <p>A shader port for Retrine and Vitrine that brings custom shaders to Spotify's player, lyrics and Lock Screen artwork.</p>
+      <p><code>Objective-C</code> · <code>Rust</code> · <code>Metal</code> · <code>Shaders</code></p>
+    </td>
+    <td valign="top" width="50%">
+      <h3><a href="https://github.com/R3I-AMI/spotify-player-themes">Spotify Player Themes</a></h3>
+      <p>An interactive collection of 36 themes and an editor for customized spotify_player interfaces.</p>
+      <p><code>TypeScript</code> · <code>Theming</code> · <code>UI/UX</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a></h3>
       <p>A fork of <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs/EeveeSpotifyReincarnated</a>, descended from the Eevee Spotify project lineage.</p>
       <p><code>Objective-C</code> · <code>iOS</code> · <code>Customization</code></p>
@@ -82,6 +95,8 @@ Building custom Spotify experiences and tools for iOS.
 <ul>
   <li><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a> — forked from <a href="https://github.com/Glongq/Vitrine-Pixie">Glongq/Vitrine-Pixie</a>, with upstream credit to <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a> and <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a>.</li>
   <li><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a> — forked from <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a>, originally derived from <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a> by Vojtěch Škopek.</li>
+  <li><a href="https://github.com/R3I-AMI/Clover">Clover</a> — a shader-port fork based on <a href="https://github.com/SpyGdev/Clover">SpyGdev/Clover</a>, for Retrine and Vitrine.</li>
+  <li><a href="https://github.com/R3I-AMI/spotify-player-themes">Spotify Player Themes</a> — a collection of themes and an interactive editor for spotify_player.</li>
   <li><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a> — forked from <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs/EeveeSpotifyReincarnated</a>, with credit to its maintainers and the Eevee/Spotilife lineage.</li>
   <li><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a> — a forked PHP project; confirm upstream source details before redistribution.</li>
 </ul>
@@ -96,6 +111,8 @@ Building custom Spotify experiences and tools for iOS.
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
   <img src="https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C">
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
