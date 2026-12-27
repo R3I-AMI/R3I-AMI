@@ -50,36 +50,36 @@ Building custom Spotify experiences and tools for iOS.
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a></h3>
-      <p>An unofficial derivative of <a href="https://github.com/Glongq/Vitrine-Pixie">Glongq/Vitrine-Pixie</a>, adding native offline downloads and an EN/RU interface to Vitrine.</p>
+      <p>An unofficial derivative of <a href="https://github.com/Glongq/Vitrine-Pixie">Vitrine-Pixie by Glongq</a>, adding native offline downloads and an EN/RU interface to Vitrine.</p>
       <p><code>Objective-C</code> · <code>iOS</code> · <code>Music</code></p>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a></h3>
-      <p>A fork of <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a>, based on <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a>.</p>
+      <p>A fork of <a href="https://github.com/My-Name-Is-Jeff/vitrine">Vitrine by My-Name-Is-Jeff</a>, based on <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a>.</p>
       <p><code>Objective-C</code> · <code>UI/UX</code> · <code>GPL-3.0</code></p>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/Clover">Clover</a></h3>
-      <p>A shader port for Retrine and Vitrine that brings custom shaders to Spotify's player, lyrics and Lock Screen artwork.</p>
+      <p>A shader port by <a href="https://github.com/SpyGdev/Clover">SpyGdev</a> for Retrine and Vitrine, bringing custom shaders to Spotify's player, lyrics and Lock Screen artwork.</p>
       <p><code>Objective-C</code> · <code>Rust</code> · <code>Metal</code> · <code>Shaders</code></p>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/spotify-player-themes">Spotify Player Themes</a></h3>
-      <p>An interactive collection of 36 themes and an editor for customized spotify_player interfaces.</p>
+      <p>An interactive collection of 36 themes and an editor for <a href="https://github.com/MBeggiato/spotify-player-themes">spotify_player-themes by MBeggiato</a>.</p>
       <p><code>TypeScript</code> · <code>Theming</code> · <code>UI/UX</code></p>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a></h3>
-      <p>A fork of <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs/EeveeSpotifyReincarnated</a>, descended from the Eevee Spotify project lineage.</p>
+      <p>A fork of <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">EeveeSpotifyReincarnated by SideloadLabs</a>, descended from the Eevee Spotify project lineage.</p>
       <p><code>Objective-C</code> · <code>iOS</code> · <code>Customization</code></p>
     </td>
     <td valign="top" width="50%">
       <h3><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a></h3>
-      <p>A forked PHP project retained for automation experiments. Upstream attribution is preserved in the source repository.</p>
+      <p>A PHP automation project retained for experiments. Original authorship and upstream attribution have not been established.</p>
       <p><code>PHP</code> · <code>Automation</code></p>
     </td>
   </tr>
@@ -93,12 +93,12 @@ Building custom Spotify experiences and tools for iOS.
 
 <div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
 <ul>
-  <li><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a> — forked from <a href="https://github.com/Glongq/Vitrine-Pixie">Glongq/Vitrine-Pixie</a>, with upstream credit to <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a> and <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a>.</li>
-  <li><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a> — forked from <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff/vitrine</a>, originally derived from <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a> by Vojtěch Škopek.</li>
-  <li><a href="https://github.com/R3I-AMI/Clover">Clover</a> — a shader-port fork based on <a href="https://github.com/SpyGdev/Clover">SpyGdev/Clover</a>, for Retrine and Vitrine.</li>
-  <li><a href="https://github.com/R3I-AMI/spotify-player-themes">Spotify Player Themes</a> — a collection of themes and an interactive editor for spotify_player.</li>
-  <li><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a> — forked from <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs/EeveeSpotifyReincarnated</a>, with credit to its maintainers and the Eevee/Spotilife lineage.</li>
-  <li><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a> — a forked PHP project; confirm upstream source details before redistribution.</li>
+  <li><a href="https://github.com/R3I-AMI/Vitrine-Pixie">Vitrine-Pixie</a> — original project and repository by <a href="https://github.com/Glongq/Vitrine-Pixie">Glongq</a>; credits the upstream <a href="https://github.com/My-Name-Is-Jeff/vitrine">Vitrine by My-Name-Is-Jeff</a> and <a href="https://github.com/skopevoj/spoti.pw">spoti.pw by Vojtěch Škopek</a>.</li>
+  <li><a href="https://github.com/R3I-AMI/vitrine">Vitrine</a> — original repository by <a href="https://github.com/My-Name-Is-Jeff/vitrine">My-Name-Is-Jeff</a>, derived from <a href="https://github.com/skopevoj/spoti.pw">spoti.pw</a> by Vojtěch Škopek.</li>
+  <li><a href="https://github.com/R3I-AMI/Clover">Clover</a> — original project and repository by <a href="https://github.com/SpyGdev/Clover">SpyGdev</a>, ported for Retrine and Vitrine.</li>
+  <li><a href="https://github.com/R3I-AMI/spotify-player-themes">Spotify Player Themes</a> — original project and repository by <a href="https://github.com/MBeggiato/spotify-player-themes">MBeggiato</a>.</li>
+  <li><a href="https://github.com/R3I-AMI/eeveespotifyreincarnated">Eevee Spotify Reincarnated</a> — original project and repository by <a href="https://github.com/SideloadLabs/EeveeSpotifyReincarnated">SideloadLabs</a>, with credit to the Eevee/Spotilife lineage.</li>
+  <li><a href="https://github.com/R3I-AMI/warp-bot">warp-bot</a> — no upstream repository is recorded; original authorship and attribution have not been established.</li>
 </ul>
 </div>
 
