@@ -22,14 +22,22 @@ Building custom Spotify experiences and tools for iOS.
 ---
 
 <div align="center">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/1705a21f-b53b-41d3-9f62-197f478ba60c" alt="Important section animation" width="180">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 > [!IMPORTANT]
 > **Repository attribution:** The projects below are forks or derivatives, not my original creations. I preserve, customize, and experiment with them while crediting their upstream maintainers and communities.
 
 <div align="center">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://i.gifer.com/2iiE.gif" alt="Anime cat girl animation" width="220">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">About</h2>
@@ -45,7 +53,11 @@ Building custom Spotify experiences and tools for iOS.
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-<img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Featured projects</h2>
@@ -90,7 +102,11 @@ Building custom Spotify experiences and tools for iOS.
 </table>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-<img src="assets/paw.gif" alt="Paw animation" width="140">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/paw.gif" alt="Paw animation" width="140">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Forks and credits</h2>
@@ -107,7 +123,11 @@ Building custom Spotify experiences and tools for iOS.
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-<img src="assets/activity.gif" alt="Circular animation" width="220">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/activity.gif" alt="Circular animation" width="220">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Tech and tools</h2>
@@ -134,7 +154,11 @@ Building custom Spotify experiences and tools for iOS.
 ---
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-<img src="https://github.com/user-attachments/assets/68486d3b-69cb-4054-95bb-4b544fea647d" alt="Sleeping cat animation" width="220">
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/68486d3b-69cb-4054-95bb-4b544fea647d" alt="Sleeping cat animation" width="220">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
