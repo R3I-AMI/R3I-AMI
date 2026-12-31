@@ -22,11 +22,11 @@ Building custom Spotify experiences and tools for iOS.
 ---
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  <img src="https://github.com/user-attachments/assets/66d2142f-d4a2-4c8f-80c1-279644ed5593" alt="Left animation" width="112">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/1705a21f-b53b-41d3-9f62-197f478ba60c" alt="Important section animation" width="180">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
+  <img src="https://github.com/user-attachments/assets/66d2142f-d4a2-4c8f-80c1-279644ed5593" alt="Right animation" width="112">
 </div>
 
 > [!IMPORTANT]
