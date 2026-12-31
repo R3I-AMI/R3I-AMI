@@ -28,6 +28,10 @@ Building custom Spotify experiences and tools for iOS.
 > [!IMPORTANT]
 > **Repository attribution:** The projects below are forks or derivatives, not my original creations. I preserve, customize, and experiment with them while crediting their upstream maintainers and communities.
 
+<div align="center">
+  <img src="https://i.gifer.com/2iiE.gif" alt="Anime cat girl animation" width="220">
+</div>
+
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">About</h2>
 
 <div style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
