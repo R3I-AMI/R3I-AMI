@@ -33,11 +33,11 @@ Building custom Spotify experiences and tools for iOS.
 > **Repository attribution:** The projects below are forks or derivatives, not my original creations. I preserve, customize, and experiment with them while crediting their upstream maintainers and communities.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  <img src="https://github.com/user-attachments/assets/549691bf-f3cf-4c14-82b6-383b546777d6" alt="Left animation" width="112">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://i.gifer.com/2iiE.gif" alt="Anime cat girl animation" width="220">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
+  <img src="https://github.com/user-attachments/assets/549691bf-f3cf-4c14-82b6-383b546777d6" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">About</h2>
