@@ -123,11 +123,11 @@ Building custom Spotify experiences and tools for iOS.
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  <img src="https://github.com/user-attachments/assets/03fca09e-d412-4e20-be13-e950d073721d" alt="Left animation" width="112">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="assets/activity.gif" alt="Circular animation" width="220">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
+  <img src="https://github.com/user-attachments/assets/03fca09e-d412-4e20-be13-e950d073721d" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Tech and tools</h2>
