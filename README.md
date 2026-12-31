@@ -154,11 +154,11 @@ Building custom Spotify experiences and tools for iOS.
 ---
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  <img src="https://github.com/user-attachments/assets/35ab0346-4ba6-463b-8e68-97e2413432c5" alt="Left animation" width="112">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://github.com/user-attachments/assets/68486d3b-69cb-4054-95bb-4b544fea647d" alt="Sleeping cat animation" width="220">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
+  <img src="https://github.com/user-attachments/assets/35ab0346-4ba6-463b-8e68-97e2413432c5" alt="Right animation" width="112">
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
