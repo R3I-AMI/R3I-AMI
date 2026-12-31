@@ -53,11 +53,11 @@ Building custom Spotify experiences and tools for iOS.
 </div>
 
 <div align="center" style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Left animation" width="112">
+  <img src="https://github.com/user-attachments/assets/58e5432f-db59-4ae3-8844-5ce4c967c30b" alt="Left animation" width="112">
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://raw.githubusercontent.com/R3I-AMI/R3I-AMI/80e787f/assets/featured-projects.gif" alt="Anime girl animation" width="220">
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/d2ed9ca8-5794-4c55-ba24-ef74184560d9" alt="Right animation" width="112">
+  <img src="https://github.com/user-attachments/assets/58e5432f-db59-4ae3-8844-5ce4c967c30b" alt="Right animation" width="112">
 </div>
 
 <h2 style="font-family: -apple-system, BlinkMacSystemFont, &quot;SF Pro Text&quot;, &quot;SF Pro Display&quot;, sans-serif;">Featured projects</h2>
